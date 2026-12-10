@@ -1,0 +1,28 @@
+{
+  "name": "level2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.8.0",
+    "@langchain/anthropic": "^1.6.8",
+    "@langchain/core": "^1.5.4",
+    "@langchain/google": "^0.2.18",
+    "@langchain/groq": "^1.3.2",
+    "@langchain/langgraph": "^1.7.8",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.11",
+    "nodemailer": "^10.6.4",
+    "nodemon": "^3.1.14",
+    "zod": "^4.6.7"
+  }
+}
